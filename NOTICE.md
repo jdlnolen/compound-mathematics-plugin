@@ -1,0 +1,3 @@
+# Sources and attribution
+
+The skill instructions, templates, elementary mathematical fixture, scripted integration example and chart are original Compound Mathematics material. The package references independently distributed tools: [Attack Hard Problems](https://github.com/jdlnolen/attack-hard-problems), [Lean](https://github.com/leanprover/lean4), [LeanBlueprint](https://github.com/PatrickMassot/leanblueprint), and [GEPA](https://github.com/gepa-ai/gepa). Install those separately under their own licenses. No third-party source package, model output transcript, external dataset, or generated Blueprint assets are distributed here.

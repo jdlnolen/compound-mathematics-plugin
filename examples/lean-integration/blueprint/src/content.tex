@@ -1,0 +1,53 @@
+All variables range over the natural numbers, including zero. These are
+elementary test claims; the fixture makes no empirical claim.
+
+\begin{definition}[D-001 r1]\label{def:sumodd}
+\lean{CompoundMathematics.sumOdd}\leanok
+Define $S(0)=0$ and $S(n+1)=S(n)+(2n+1)$.
+Thus $S(n)$ sums the first $n$ odd natural numbers.
+\end{definition}
+
+\begin{theorem}[C-001 r1]\label{thm:square}
+\uses{def:sumodd}
+\lean{CompoundMathematics.sumOdd_eq_square}\leanok
+For every $n\in\mathbb N$, $S(n)=n\cdot n$.
+\end{theorem}
+\begin{proof}
+\uses{def:sumodd}\leanok
+At zero both sides are zero. If $S(n)=n^2$, the recurrence gives
+$S(n+1)=n^2+2n+1=(n+1)^2$. Induction proves the assertion.
+\end{proof}
+
+The original target C-002 r1 was $\forall n\in\mathbb N,\ 0<n\cdot n$.
+It is false at zero. C-002 r2 records the repaired statement with its
+additional hypothesis; it does not replace the original target silently.
+
+\begin{theorem}[C-002 r2]\label{thm:positive}
+\lean{CompoundMathematics.square_pos_of_pos}\leanok
+For every $n\in\mathbb N$, if $0<n$, then $0<n\cdot n$.
+\end{theorem}
+\begin{proof}\leanok
+Both factors are positive, so their product is positive.
+\end{proof}
+
+\begin{theorem}[C-003 r1]\label{thm:refutation}
+\lean{CompoundMathematics.not_all_squares_pos}\leanok
+It is not the case that every natural number has a strictly positive square.
+\end{theorem}
+\begin{proof}\leanok
+A universal assertion would give $0<0\cdot0=0$, a contradiction.
+\end{proof}
+
+\begin{theorem}[C-004 r1]\label{thm:sumpositive}
+\uses{def:sumodd}
+\lean{CompoundMathematics.sumOdd_pos_of_pos}\leanok
+For every $n\in\mathbb N$, if $0<n$, then $0<S(n)$.
+\end{theorem}
+\begin{proof}
+\uses{thm:square,thm:positive}\leanok
+Replace $S(n)$ by $n\cdot n$ using C-001, then apply C-002 r2.
+\end{proof}
+
+The completion markers refer to the recorded Lean checks. Rendering this
+page, resolving a declaration name, and reviewing correspondence are separate
+checks. The dossier records their scope.

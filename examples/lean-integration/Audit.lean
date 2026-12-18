@@ -1,0 +1,11 @@
+import Claims
+
+#check CompoundMathematics.sumOdd
+#print CompoundMathematics.sumOdd_eq_square
+#print CompoundMathematics.square_pos_of_pos
+#print CompoundMathematics.not_all_squares_pos
+#print CompoundMathematics.sumOdd_pos_of_pos
+#print axioms CompoundMathematics.sumOdd_eq_square
+#print axioms CompoundMathematics.square_pos_of_pos
+#print axioms CompoundMathematics.not_all_squares_pos
+#print axioms CompoundMathematics.sumOdd_pos_of_pos

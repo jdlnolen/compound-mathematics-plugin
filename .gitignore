@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.lake/
+.build/
+*.olean
+*.ilean
+examples/lean-integration/build/
+examples/lean-integration/blueprint/web/
+examples/lean-integration/blueprint/print/
+.installation-receipt.json
+examples/gepa-synthetic/ledger.json
+examples/gepa-synthetic/engine-output/
+examples/gepa-synthetic/engine-state/

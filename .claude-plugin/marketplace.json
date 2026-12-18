@@ -1,0 +1,15 @@
+{
+  "name": "jdlnolen-compound-mathematics",
+  "description": "Mathematical research and proof workflows.",
+  "owner": {
+    "name": "jdlnolen"
+  },
+  "plugins": [
+    {
+      "name": "compound-mathematics",
+      "source": "./",
+      "version": "0.1.2",
+      "description": "Claims, written proofs, Lean Blueprint audits, and bounded research."
+    }
+  ]
+}

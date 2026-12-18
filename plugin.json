@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "compound-mathematics",
+  "version": "0.1.2",
+  "description": "Develop mathematical questions, explore conjectures, check proofs, and preserve verified learning.",
+  "author": {
+    "name": "jdlnolen"
+  },
+  "keywords": [
+    "mathematics",
+    "conjectures",
+    "proofs"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Compound Mathematics",
+        "shortDescription": "Explore conjectures and develop verified mathematics",
+        "developerName": "jdlnolen",
+        "category": "Productivity"
+      }
+    }
+  },
+  "license": "MIT"
+}

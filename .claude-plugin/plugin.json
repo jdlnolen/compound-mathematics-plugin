@@ -1,0 +1,10 @@
+{
+  "name": "compound-mathematics",
+  "version": "0.1.2",
+  "description": "Develop mathematical questions, explore conjectures, check proofs, and preserve verified learning.",
+  "author": {
+    "name": "jdlnolen"
+  },
+  "skills": "./skills/",
+  "license": "MIT"
+}
